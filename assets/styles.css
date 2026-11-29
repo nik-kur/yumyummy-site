@@ -133,7 +133,7 @@ header .brand {
   text-decoration: none;
   color: var(--ink);
 }
-header .brand img { width: 32px; height: 32px; display: block; flex-shrink: 0; object-fit: contain; }
+header .brand img { width: 32px; height: 32px; display: block; flex-shrink: 0; object-fit: contain; border-radius: 8px; box-shadow: 0 0 0 1px rgba(60,40,20,.12); }
 header .brand-name {
   font-family: var(--serif);
   font-weight: 700;
@@ -313,7 +313,7 @@ footer {
   text-decoration: none;
   color: var(--ink);
 }
-.foot-brand .brand img { width: 32px; height: 32px; display: block; }
+.foot-brand .brand img { width: 32px; height: 32px; display: block; border-radius: 8px; box-shadow: 0 0 0 1px rgba(60,40,20,.12); }
 .foot-brand .brand-name {
   font-family: var(--serif);
   font-weight: 700;
