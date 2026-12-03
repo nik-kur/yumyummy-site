@@ -1,0 +1,6 @@
+# All crawlers, including AI search crawlers (OAI-SearchBot, ChatGPT-User, Claude-SearchBot,
+# Claude-User, PerplexityBot, Googlebot, Bingbot), may crawl the whole site.
+User-agent: *
+Allow: /
+
+Sitemap: https://yumyummy.ai/sitemap.xml
