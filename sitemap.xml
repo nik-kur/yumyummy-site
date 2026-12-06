@@ -1,16 +1,152 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url><loc>https://yumyummy.ai/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://yumyummy.ai/support.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://yumyummy.ai/privacy.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://yumyummy.ai/terms.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://yumyummy.ai/refunds.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://yumyummy.ai/guides/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://yumyummy.ai/help/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://yumyummy.ai/guides/restaurant-calories/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://yumyummy.ai/guides/packaged-food-calories/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://yumyummy.ai/guides/ai-calorie-tracker-accuracy/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://yumyummy.ai/guides/count-calories-from-a-photo/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://yumyummy.ai/guides/log-meals-by-voice-or-text/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://yumyummy.ai/guides/what-to-order-when-counting-calories/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://yumyummy.ai/guides/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yumyummy.ai/ru/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/guides/"/>
+  </url>
+  <url><loc>https://yumyummy.ai/help/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/help/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/help/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yumyummy.ai/ru/help/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/help/"/>
+  </url>
+  <url><loc>https://yumyummy.ai/guides/restaurant-calories/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/guides/restaurant-calories/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/guides/restaurant-calories/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yumyummy.ai/ru/guides/restaurant-calories/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/guides/restaurant-calories/"/>
+  </url>
+  <url><loc>https://yumyummy.ai/guides/packaged-food-calories/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/guides/packaged-food-calories/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/guides/packaged-food-calories/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yumyummy.ai/ru/guides/packaged-food-calories/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/guides/packaged-food-calories/"/>
+  </url>
+  <url><loc>https://yumyummy.ai/guides/ai-calorie-tracker-accuracy/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/guides/ai-calorie-tracker-accuracy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/guides/ai-calorie-tracker-accuracy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yumyummy.ai/ru/guides/ai-calorie-tracker-accuracy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/guides/ai-calorie-tracker-accuracy/"/>
+  </url>
+  <url><loc>https://yumyummy.ai/guides/count-calories-from-a-photo/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/guides/count-calories-from-a-photo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/guides/count-calories-from-a-photo/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yumyummy.ai/ru/guides/count-calories-from-a-photo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/guides/count-calories-from-a-photo/"/>
+  </url>
+  <url><loc>https://yumyummy.ai/guides/log-meals-by-voice-or-text/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/guides/log-meals-by-voice-or-text/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/guides/log-meals-by-voice-or-text/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yumyummy.ai/ru/guides/log-meals-by-voice-or-text/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/guides/log-meals-by-voice-or-text/"/>
+  </url>
+  <url><loc>https://yumyummy.ai/guides/what-to-order-when-counting-calories/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/guides/what-to-order-when-counting-calories/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/guides/what-to-order-when-counting-calories/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yumyummy.ai/ru/guides/what-to-order-when-counting-calories/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/guides/what-to-order-when-counting-calories/"/>
+  </url>
+  <url><loc>https://yumyummy.ai/es/guides/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yumyummy.ai/ru/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/guides/"/>
+  </url>
+  <url><loc>https://yumyummy.ai/es/help/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/help/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/help/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yumyummy.ai/ru/help/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/help/"/>
+  </url>
+  <url><loc>https://yumyummy.ai/es/guides/restaurant-calories/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/guides/restaurant-calories/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/guides/restaurant-calories/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yumyummy.ai/ru/guides/restaurant-calories/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/guides/restaurant-calories/"/>
+  </url>
+  <url><loc>https://yumyummy.ai/es/guides/packaged-food-calories/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/guides/packaged-food-calories/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/guides/packaged-food-calories/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yumyummy.ai/ru/guides/packaged-food-calories/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/guides/packaged-food-calories/"/>
+  </url>
+  <url><loc>https://yumyummy.ai/es/guides/ai-calorie-tracker-accuracy/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/guides/ai-calorie-tracker-accuracy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/guides/ai-calorie-tracker-accuracy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yumyummy.ai/ru/guides/ai-calorie-tracker-accuracy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/guides/ai-calorie-tracker-accuracy/"/>
+  </url>
+  <url><loc>https://yumyummy.ai/es/guides/count-calories-from-a-photo/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/guides/count-calories-from-a-photo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/guides/count-calories-from-a-photo/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yumyummy.ai/ru/guides/count-calories-from-a-photo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/guides/count-calories-from-a-photo/"/>
+  </url>
+  <url><loc>https://yumyummy.ai/es/guides/log-meals-by-voice-or-text/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/guides/log-meals-by-voice-or-text/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/guides/log-meals-by-voice-or-text/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yumyummy.ai/ru/guides/log-meals-by-voice-or-text/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/guides/log-meals-by-voice-or-text/"/>
+  </url>
+  <url><loc>https://yumyummy.ai/es/guides/what-to-order-when-counting-calories/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/guides/what-to-order-when-counting-calories/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/guides/what-to-order-when-counting-calories/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yumyummy.ai/ru/guides/what-to-order-when-counting-calories/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/guides/what-to-order-when-counting-calories/"/>
+  </url>
+  <url><loc>https://yumyummy.ai/ru/guides/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yumyummy.ai/ru/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/guides/"/>
+  </url>
+  <url><loc>https://yumyummy.ai/ru/help/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/help/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/help/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yumyummy.ai/ru/help/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/help/"/>
+  </url>
+  <url><loc>https://yumyummy.ai/ru/guides/restaurant-calories/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/guides/restaurant-calories/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/guides/restaurant-calories/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yumyummy.ai/ru/guides/restaurant-calories/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/guides/restaurant-calories/"/>
+  </url>
+  <url><loc>https://yumyummy.ai/ru/guides/packaged-food-calories/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/guides/packaged-food-calories/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/guides/packaged-food-calories/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yumyummy.ai/ru/guides/packaged-food-calories/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/guides/packaged-food-calories/"/>
+  </url>
+  <url><loc>https://yumyummy.ai/ru/guides/ai-calorie-tracker-accuracy/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/guides/ai-calorie-tracker-accuracy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/guides/ai-calorie-tracker-accuracy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yumyummy.ai/ru/guides/ai-calorie-tracker-accuracy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/guides/ai-calorie-tracker-accuracy/"/>
+  </url>
+  <url><loc>https://yumyummy.ai/ru/guides/count-calories-from-a-photo/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/guides/count-calories-from-a-photo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/guides/count-calories-from-a-photo/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yumyummy.ai/ru/guides/count-calories-from-a-photo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/guides/count-calories-from-a-photo/"/>
+  </url>
+  <url><loc>https://yumyummy.ai/ru/guides/log-meals-by-voice-or-text/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/guides/log-meals-by-voice-or-text/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/guides/log-meals-by-voice-or-text/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yumyummy.ai/ru/guides/log-meals-by-voice-or-text/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/guides/log-meals-by-voice-or-text/"/>
+  </url>
+  <url><loc>https://yumyummy.ai/ru/guides/what-to-order-when-counting-calories/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/guides/what-to-order-when-counting-calories/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/guides/what-to-order-when-counting-calories/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yumyummy.ai/ru/guides/what-to-order-when-counting-calories/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/guides/what-to-order-when-counting-calories/"/>
+  </url>
 </urlset>
