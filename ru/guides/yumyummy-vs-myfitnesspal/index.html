@@ -32,10 +32,11 @@
   main .guide-list a{font-weight:600}
   main dl dt{font-weight:600;margin-top:18px}
   main dl dd{margin:4px 0 0}
-  main .cmp{width:100%;border-collapse:collapse;margin:18px 0;font-size:15px}
-  main .cmp th,main .cmp td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--n200)}
+  main .cmp{width:100%;border-collapse:collapse;margin:18px 0;font-size:15px;table-layout:fixed}
+  main .cmp th,main .cmp td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--n200);overflow-wrap:break-word;hyphens:auto}
   main .cmp thead th{font-weight:700}
-  main .cmp tbody th{font-weight:600;width:24%}
+  main .cmp thead th:first-child{width:28%}
+  main .cmp tbody th{font-weight:600}
   main .table-wrap{overflow-x:auto}
 </style>
 
