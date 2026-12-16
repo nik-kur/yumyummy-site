@@ -66,7 +66,7 @@
 
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">Effective date: 28 February 2026 &nbsp;·&nbsp; Last updated: 12 December 2026</p>
+  <p class="meta">Effective date: 28 February 2026 &nbsp;·&nbsp; Last updated: 16 December 2026</p>
 
   <p>YumYummy ("we", "us", "our") is committed to protecting your privacy. This Privacy Policy explains what personal data we collect, how we use it, with whom we share it, and what rights you have in relation to it. It applies to the YumYummy mobile app for iOS ("the App") and the YumYummy Telegram bot (@yum_yummybot) — together, the "Service".</p>
 
@@ -97,6 +97,9 @@
   <ul>
     <li><strong>Technical logs</strong> — server-side logs including timestamps and error traces, used for debugging and service monitoring. These logs do not include message content.</li>
     <li><strong>Product analytics</strong> — we record in-app events (for example screens viewed, features used, onboarding and subscription funnel steps) to understand how the Service is used and to improve it. These events are linked to a pseudonymous analytics identifier and to your account, and are processed by our analytics provider (PostHog). We do not use this data for third-party advertising inside the App.</li>
+    <li><strong>Session recordings</strong> — from app version 1.4.1, for a share of new installs, our analytics provider (PostHog) records how the App's screens are used (taps, scrolls, and screen contents) so we can find confusing screens and bugs. Text you type (such as your name, email, or meal descriptions) is masked on the device and never leaves your phone in a recording, and so are your food photos, the camera, and the system photo picker. Recordings are linked to the same pseudonymous analytics identifier, are not used for advertising, and are deleted automatically after up to 90 days.</li>
+    <li><strong>Crash reports</strong> — if the App crashes or hits an error, an error report (stack trace, app and device information, and your pseudonymous account ID) is sent to our error-monitoring provider (Sentry) so we can fix it.</li>
+    <li><strong>Ad attribution in the App</strong> — to learn which ad campaign led to an install or subscription, the App uses an attribution provider (AppsFlyer). Your device's advertising identifier (IDFA) is shared only if you allow tracking in Apple's App Tracking Transparency prompt; otherwise attribution relies on Apple's privacy-preserving methods and non-identifying install data.</li>
     <li><strong>Device &amp; app information</strong> — app version, operating-system version, device model, and general (non-precise) region, used for diagnostics and compatibility.</li>
     <li><strong>AI usage metrics</strong> — aggregate counts of AI model tokens consumed and web search queries performed per request. These metrics are linked to your account and used to enforce fair-use limits (see our <a href="terms.html">Terms &amp; Conditions</a>, Section 7) and to monitor service costs. We do not store the content of AI responses in usage records — only numerical token counts and estimated processing costs.</li>
   </ul>
@@ -145,7 +148,7 @@
         <td style="padding:8px 12px;">Legal obligation</td>
       </tr>
       <tr>
-        <td style="padding:8px 12px;">Understanding and improving the Service through product analytics and diagnostics (screens viewed, features used, funnel steps)</td>
+        <td style="padding:8px 12px;">Understanding and improving the Service through product analytics, session recordings, crash reports and diagnostics (screens viewed, features used, funnel steps)</td>
         <td style="padding:8px 12px;">Legitimate interests</td>
       </tr>
     </tbody>
@@ -157,7 +160,7 @@
   <ul>
     <li><strong>Apple</strong> (App Store in-app purchases) — processes subscriptions bought in the iOS App and billing. <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a></li>
     <li><strong>Adapty Tech Inc.</strong> (subscription management) — validates App Store receipts and stores subscription status linked to a pseudonymous customer identifier. <a href="https://adapty.io/privacy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a></li>
-    <li><strong>PostHog</strong> (product analytics) — receives in-app and website usage events tied to a pseudonymous identifier, used to measure and improve the Service. <a href="https://posthog.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a></li>
+    <li><strong>PostHog</strong> (product analytics) — receives in-app and website usage events tied to a pseudonymous identifier, used to measure and improve the Service, and session recordings of the App with typed text and food photos masked. <a href="https://posthog.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a></li>
     <li id="ai-processing"><strong>AI processing partners</strong> — the App's core features (meal parsing, photo recognition, voice transcription, restaurant nutrition lookup, and the AI Advisor) are powered by third-party AI services. When you log a meal or ask the Advisor a question, the content you submit — meal description text, voice recordings (for transcription), food photos, and your Advisor questions, together with the nutrition context needed to answer (such as your daily targets) — is sent to one or more of our AI processing partners for analysis. The App asks for your explicit permission before the first time any data is shared with these services. Our AI processing partners currently are:
       <ul>
         <li><strong>Google LLC (Gemini API)</strong> — meal parsing and photo recognition. Data is processed under Google's API terms; it is not used to train Google's models. <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener noreferrer">API Terms</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a></li>
@@ -168,7 +171,9 @@
     <li><strong>Telegram</strong> (Telegram Stars payments and bot platform) — processes subscription payments and bot interactions. <a href="https://telegram.org/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a></li>
     <li><strong>Paddle.com Market Limited</strong> (merchant of record for web card payments) — processes card, Apple Pay, and Google Pay transactions, handles invoicing, sales tax / VAT, and refunds for web payments. <a href="https://www.paddle.com/legal/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a></li>
     <li><strong>Cloud hosting &amp; storage providers</strong> (servers, database, and object storage for meal photos) — process data as data processors on our behalf under appropriate security standards.</li>
-    <li><strong>Advertising &amp; attribution partners — marketing website only.</strong> Our public website (yumyummy.ai) uses the <strong>Meta (Facebook) Pixel</strong> and <strong>TikTok Pixel</strong> to measure ad campaigns. These run on the website only and are <em>not</em> present in the iOS App. See <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta's</a> and <a href="https://www.tiktok.com/legal/page/global/privacy-policy/en" target="_blank" rel="noopener noreferrer">TikTok's</a> privacy policies.</li>
+    <li><strong>Functional Software, Inc. (Sentry)</strong> (error monitoring) — receives crash and error reports from the App, linked to a pseudonymous account ID. <a href="https://sentry.io/privacy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a></li>
+    <li><strong>AppsFlyer Ltd.</strong> (mobile ad attribution) — tells us which ad campaign led to an App install or subscription; receives install and subscription events, and your device's advertising identifier only if you allowed tracking in Apple's prompt. Attribution results may be shared with the ad networks where our ads ran (such as Meta and TikTok) to measure those campaigns. <a href="https://www.appsflyer.com/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a></li>
+    <li><strong>Advertising pixels — marketing website only.</strong> Our public website (yumyummy.ai) uses the <strong>Meta (Facebook) Pixel</strong> and <strong>TikTok Pixel</strong> to measure ad campaigns. These pixels run on the website only and are <em>not</em> present in the iOS App. See <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta's</a> and <a href="https://www.tiktok.com/legal/page/global/privacy-policy/en" target="_blank" rel="noopener noreferrer">TikTok's</a> privacy policies.</li>
   </ul>
 
   <h2>5. Data Retention</h2>
@@ -178,6 +183,7 @@
     <li><strong>Voice audio files</strong> — deleted immediately after transcription; we do not store raw audio.</li>
     <li><strong>Barcode/label images (Telegram bot)</strong> — deleted immediately after product recognition; we do not store them.</li>
     <li><strong>Technical logs</strong> — retained for up to 90 days, then deleted automatically.</li>
+    <li><strong>Session recordings and crash reports</strong> — retained for up to 90 days, then deleted automatically.</li>
     <li><strong>AI usage records</strong> — aggregate token counts and cost estimates per request, retained for up to 12 months for billing and analytics purposes, then deleted automatically.</li>
     <li><strong>Subscription transaction records</strong> — retained for up to 7 years as required by applicable financial and tax regulations.</li>
   </ul>
