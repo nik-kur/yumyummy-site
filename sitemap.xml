@@ -347,4 +347,20 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://yumyummy.ai/ru/guides/yumyummy-vs-macrofactor/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/guides/yumyummy-vs-macrofactor/"/>
   </url>
+  <!-- blog:start -->
+  <url><loc>https://yumyummy.ai/guides/can-chatgpt-count-calories/</loc><lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/guides/can-chatgpt-count-calories/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/guides/can-chatgpt-count-calories/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/guides/can-chatgpt-count-calories/"/>
+  </url>
+  <url><loc>https://yumyummy.ai/es/guides/can-chatgpt-count-calories/</loc><lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/guides/can-chatgpt-count-calories/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/guides/can-chatgpt-count-calories/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/guides/can-chatgpt-count-calories/"/>
+  </url>
+  <url><loc>https://yumyummy.ai/guides/is-cal-ai-accurate/</loc><lastmod>2026-12-19</lastmod>
+  </url>
+  <url><loc>https://yumyummy.ai/ru/guides/kfc-kazakhstan-calories/</loc><lastmod>2026-12-19</lastmod>
+  </url>
+  <!-- blog:end -->
 </urlset>

@@ -1,0 +1,78 @@
+{
+ "title": "Can ChatGPT count calories from a photo? What studies show",
+ "description": "Yes, but it is an estimate: 2025 studies found ChatGPT off by 30–36% on average from a photo alone; one found far less error with ingredients and amounts.",
+ "h1": "Can ChatGPT count calories from a photo?",
+ "date_published": "2026-12-19",
+ "date_modified": "2026-12-19",
+ "answer": "<p>Yes, ChatGPT can count calories from a photo or a written description, but what you get is an estimate, not a measurement. In a 2025 study, ChatGPT-5 missed by 30.5% on average (about 123 kcal per dish) from a photo alone, and by 13.9% when it also got the ingredients with amounts; another 2025 study measured a 35.8% average error for ChatGPT-4o.</p>\n<p>So ChatGPT is a fair starting point for a rough number. If you track every day, you need the official figure wherever one exists and a record of which numbers are guesses.</p>",
+ "body": "<h2>Can ChatGPT read calories from a food picture?</h2>\n<p>Yes. ChatGPT accepts images in a conversation: OpenAI's own help page says you can upload a photo and ask about what is in it (<a href=\"https://help.openai.com/en/articles/8400551\" target=\"_blank\" rel=\"noopener\">ChatGPT Image Inputs FAQ</a>). Send a picture of your plate, ask for the calories, and it will name the foods, guess the portions and give you a total. You can also skip the photo and describe the meal in words.</p>\n<p>The question is not whether it answers, but how close the answer is. That has now been measured. For how photo logging works in general, see <a href=\"/guides/count-calories-from-a-photo/\">counting calories from a photo</a>.</p>\n\n<h2>Does ChatGPT count calories accurately? What the studies found</h2>\n<p>Three peer-reviewed studies from 2025 compared ChatGPT's estimates with reference values for each meal, from weighed food or published recipes. \"Average error\" below is the mean absolute percentage error: how far off a single estimate was, in either direction.</p>\n<div class=\"table-wrap\"><table>\n<thead><tr><th>Study</th><th>Model</th><th>What was tested</th><th>Reported energy (kcal) result</th></tr></thead>\n<tbody>\n<tr><td>Rodríguez-Jiménez et al., <em>Nutrients</em>, 2025</td><td>ChatGPT-5</td><td>195 dishes: photo only, photo plus details, photo plus ingredient amounts, ingredients only</td><td>Photo only: 30.51% average error (123 kcal). Photo plus ingredients with amounts: 13.92% (53 kcal). Ingredients only: 18.05% (67 kcal)</td></tr>\n<tr><td>Fridolfsson et al., <em>Current Developments in Nutrition</em>, 2025</td><td>ChatGPT-4o, Claude 3.5 Sonnet, Gemini 1.5 Pro</td><td>52 photos of weighed foods and meals in small, medium and large portions</td><td>35.8% average error for ChatGPT-4o and for Claude, 64.2% for Gemini. All three underestimated more as portions grew</td></tr>\n<tr><td>O'Hara et al., <em>Nutrients</em>, 2025</td><td>ChatGPT-4</td><td>114 photos of 38 meals, each in three portion sizes</td><td>Median estimate 525 kcal vs 524.5 kcal actual (0.1% apart). Meal weight underestimated in 87 of 114 photos (76.3%)</td></tr>\n</tbody></table></div>\n<p class=\"note\">Sources: the three studies listed under Sources below, checked 2026-12-19. The O'Hara figure is a median across all meals, not the error on a single meal.</p>\n<p>Read together: across many meals the typical estimate can land close to the typical real value, but a single photo estimate was off by about a third on average. And the error is not random. In the O'Hara study ChatGPT judged the weight of small portions well and of medium and large ones poorly, so bigger meals tend to come out low.</p>\n\n<h2>Why ChatGPT gets calories wrong</h2>\n<ul>\n<li><strong>Portion size from a flat picture.</strong> A photo has no scale. Fridolfsson and colleagues note that \"challenges remain in obtaining in-depth information from 2D images\", and all three models they tested underestimated more as portions grew.</li>\n<li><strong>Oil, butter and sauces you cannot see.</strong> The ChatGPT-5 study added non-visual details such as the type and amount of fat and sweetener, and the average error dropped from 30.51% to 24.35%. One tablespoon of olive oil (13.5 g) carries about 119 kcal according to <a href=\"https://fdc.nal.usda.gov/food-details/171413/nutrients\" target=\"_blank\" rel=\"noopener\">USDA FoodData Central</a> (884 kcal per 100 g), and a camera rarely sees it.</li>\n<li><strong>Hidden ingredients and cooking method.</strong> In the O'Hara study, ChatGPT itself flagged unseen ingredients and cooking methods as reasons for uncertainty, and one of its estimates assumed the butter was \"spread thinly\".</li>\n<li><strong>Recipe and country differences.</strong> The same dish is made differently from place to place, and portion norms differ too: the O'Hara paper notes that recommended servings of breakfast cereal range from 18 to 60 g across countries.</li>\n<li><strong>Restaurant dishes.</strong> A chain's burrito is not a generic burrito. In the US, chains with 20 or more locations must post calories and provide full nutrition on request (<a href=\"https://www.fda.gov/food/food-labeling-nutrition/menu-labeling-requirements\" target=\"_blank\" rel=\"noopener\">FDA menu labeling rules</a>), so an exact figure usually exists. A guess from a photo throws it away. More in <a href=\"/guides/restaurant-calories/\">how to count calories at a restaurant</a>.</li>\n</ul>\n\n<h2>How to get better results when you track calories with ChatGPT</h2>\n<ul>\n<li><strong>Give the weight or portion.</strong> \"180 g cooked rice\" beats \"a bowl of rice\". The ChatGPT-5 study's biggest gain came from adding ingredient amounts.</li>\n<li><strong>List the ingredients, including the fat.</strong> Say \"fried in a tablespoon of olive oil\" or \"with ranch dressing\". This is the part a photo misses.</li>\n<li><strong>Name the brand or restaurant.</strong> Then check the chain's or manufacturer's published nutrition rather than accepting a generic estimate.</li>\n<li><strong>Ask for a per-item breakdown.</strong> A list of each food with its portion and calories lets you spot the one line that is wrong.</li>\n<li><strong>Check against official data.</strong> For packaged food use the label; for whole foods, <a href=\"https://fdc.nal.usda.gov/\" target=\"_blank\" rel=\"noopener\">USDA FoodData Central</a>.</li>\n<li><strong>Send the photo and the words together.</strong> In the ChatGPT-5 study, photo plus ingredients (13.92%) beat ingredients alone (18.05%), and both beat the photo alone.</li>\n</ul>\n\n<h2>Can ChatGPT track my calories day to day?</h2>\n<p>A chatbot answers one question at a time. Tracking means more: the same meal logged the same way every day, a running total against a target, and knowing which entries are solid and which are guesses. That is the gap a dedicated tracker fills, and it is where YumYummy is different from asking a chatbot.</p>\n<ul>\n<li><strong>Official data first.</strong> Before estimating, YumYummy looks for published numbers: restaurant menus, including local chains, brand pages, nutrition labels and USDA FoodData Central.</li>\n<li><strong>Every entry is labeled.</strong> <strong>Exact</strong>, <strong>Estimate</strong> or <strong>Approximate</strong>, with a link to the source for each part of the meal. You can correct any portion.</li>\n<li><strong>Estimates show their work.</strong> A dish with no published data is broken into ingredients, with the assumptions listed.</li>\n<li><strong>A diary, not a chat.</strong> Meals logged by photo, text or voice go into a diary with daily totals against targets set with the Mifflin–St Jeor formula.</li>\n</ul>\n<p>For a broader look at where AI calorie numbers come from, see <a href=\"/guides/ai-calorie-tracker-accuracy/\">how accurate AI calorie trackers are</a>, or <a href=\"/guides/log-meals-by-voice-or-text/\">logging meals by voice or text</a>.</p>",
+ "app_box": "Log a meal by photo, text or voice in about 10 seconds. YumYummy looks for the restaurant's, brand's or USDA's published numbers first, marks every entry Exact, Estimate or Approximate with its source, and keeps your daily totals against your target.",
+ "faq": [
+  {
+   "q": "Can ChatGPT track my calories?",
+   "a": "It can estimate each meal you photograph or describe, and you can ask it to add them up. Studies put a single photo estimate about 30–36% off on average, so for daily tracking a diary that uses official data where it exists and flags estimates is more reliable."
+  },
+  {
+   "q": "Is ChatGPT more accurate with a photo or a description?",
+   "a": "Both together work best. In a 2025 ChatGPT-5 study the average error was 30.51% for a photo alone, 18.05% for an ingredient list with amounts, and 13.92% for the photo plus that list."
+  },
+  {
+   "q": "Does ChatGPT underestimate calories?",
+   "a": "Often, for bigger meals. In a 2025 study ChatGPT-4 underestimated the weight of medium and large meals (87 of 114 photos came out too light), and another found that ChatGPT-4o, Claude and Gemini all underestimated calories more as portions grew."
+  },
+  {
+   "q": "Does ChatGPT count calories correctly for restaurant food?",
+   "a": "It can only estimate what it sees or what you tell it. US chains with 20 or more locations must list calories on their menus, so for a chain dish the restaurant's own number is the one to use."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Rodríguez-Jiménez M. et al. Image-Based Dietary Energy and Macronutrients Estimation with ChatGPT-5. Nutrients, 2025",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12655113/",
+   "checked": "2026-12-19"
+  },
+  {
+   "name": "Fridolfsson J. et al. Performance Evaluation of 3 Large Language Models for Nutritional Content Estimation from Food Images. Current Developments in Nutrition, 2025",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12513282/",
+   "checked": "2026-12-19"
+  },
+  {
+   "name": "O'Hara C. et al. An Evaluation of ChatGPT for Nutrient Content Estimation from Meal Photographs. Nutrients, 2025",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11858203/",
+   "checked": "2026-12-19"
+  },
+  {
+   "name": "OpenAI Help Center: ChatGPT Image Inputs FAQ",
+   "url": "https://help.openai.com/en/articles/8400551",
+   "checked": "2026-12-19"
+  },
+  {
+   "name": "USDA FoodData Central: Oil, olive, salad or cooking (SR Legacy 171413)",
+   "url": "https://fdc.nal.usda.gov/food-details/171413/nutrients",
+   "checked": "2026-12-19"
+  },
+  {
+   "name": "U.S. FDA: Menu Labeling Requirements",
+   "url": "https://www.fda.gov/food/food-labeling-nutrition/menu-labeling-requirements",
+   "checked": "2026-12-19"
+  }
+ ],
+ "related": [
+  {
+   "slug": "ai-calorie-tracker-accuracy",
+   "title": "How accurate are AI calorie trackers?"
+  },
+  {
+   "slug": "count-calories-from-a-photo",
+   "title": "Can you count calories from a photo of your food?"
+  },
+  {
+   "slug": "restaurant-calories",
+   "title": "How to count calories at a restaurant, including local chains"
+  },
+  {
+   "slug": "log-meals-by-voice-or-text",
+   "title": "How to log meals by voice or text in seconds"
+  }
+ ]
+}
