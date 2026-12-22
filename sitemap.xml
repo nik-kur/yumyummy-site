@@ -348,6 +348,8 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yumyummy.ai/guides/yumyummy-vs-macrofactor/"/>
   </url>
   <!-- blog:start -->
+  <url><loc>https://yumyummy.ai/es/guides/app-para-contar-calorias/</loc><lastmod>2026-12-22</lastmod>
+  </url>
   <url><loc>https://yumyummy.ai/guides/can-chatgpt-count-calories/</loc><lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://yumyummy.ai/guides/can-chatgpt-count-calories/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://yumyummy.ai/es/guides/can-chatgpt-count-calories/"/>
@@ -361,6 +363,8 @@
   <url><loc>https://yumyummy.ai/guides/is-cal-ai-accurate/</loc><lastmod>2026-12-19</lastmod>
   </url>
   <url><loc>https://yumyummy.ai/ru/guides/kfc-kazakhstan-calories/</loc><lastmod>2026-12-19</lastmod>
+  </url>
+  <url><loc>https://yumyummy.ai/ru/guides/shawarma-calories/</loc><lastmod>2026-12-22</lastmod>
   </url>
   <!-- blog:end -->
 </urlset>
