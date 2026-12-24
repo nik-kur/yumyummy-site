@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["WZAXY7M3G5.ai.yumyummy.app"],
+        "components": [{ "/": "/start/*", "comment": "App Store page links that open the matching start of the app (1.5+)" }]
+      }
+    ]
+  }
+}
