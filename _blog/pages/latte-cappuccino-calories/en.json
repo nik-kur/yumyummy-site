@@ -1,0 +1,142 @@
+{
+  "title": "Latte and cappuccino calories by size and milk",
+  "description": "A 16 oz latte with 2% milk has about 190–210 calories and a 16 oz cappuccino about 130–140. Tables by size and milk from USDA data and chain menus.",
+  "h1": "Latte and cappuccino calories",
+  "date_published": "2026-12-29",
+  "date_modified": "2026-12-29",
+  "answer": "<p>A 12 oz latte made with 2% milk has about 150 to 160 calories, and a 12 oz cappuccino about 100. In a 16 oz cup (a Starbucks grande) it is about 190 to 210 calories for a latte and 130 to 140 for a cappuccino; whole milk adds about a fifth, skim milk takes off about a third.</p><p>The latte is higher because it holds more milk: USDA's recipe puts 10 fl oz of milk in a 12 oz latte and 6 fl oz in a 12 oz cappuccino. The espresso itself adds only about 3 calories per ounce, so almost every calorie comes from the milk and from any sugar or syrup.</p>",
+  "body": "<h2>Latte calories by size and milk</h2><p>We built each drink from USDA FoodData Central data with the proportions of USDA's own latte recipe (survey database FNDDS): 1 part espresso to 5 parts milk. So a 12 oz latte is 2 fl oz of espresso and 10 fl oz of milk, and a 16 oz latte is about 2.7 fl oz of espresso and 13.3 fl oz of milk. USDA counts a fluid ounce of milk as 30.5 g and an ounce of <a href=\"https://fdc.nal.usda.gov/food-details/2710378/nutrients\" target=\"_blank\" rel=\"noopener\">espresso</a> as 30 g at 9 calories per 100 g, so the espresso adds about 2.7 calories per ounce.</p><div class=\"table-wrap\"><table><thead><tr><th>Milk</th><th>8 oz</th><th>12 oz</th><th>16 oz</th><th>20 oz</th></tr></thead><tbody><tr><td><a href=\"https://fdc.nal.usda.gov/food-details/2705385/nutrients\" target=\"_blank\" rel=\"noopener\">Whole milk</a></td><td class=\"num\">128</td><td class=\"num\">191</td><td class=\"num\">255</td><td class=\"num\">319</td></tr><tr><td><a href=\"https://fdc.nal.usda.gov/food-details/2705386/nutrients\" target=\"_blank\" rel=\"noopener\">2% milk</a></td><td class=\"num\">105</td><td class=\"num\">158</td><td class=\"num\">211</td><td class=\"num\">263</td></tr><tr><td><a href=\"https://fdc.nal.usda.gov/food-details/2705388/nutrients\" target=\"_blank\" rel=\"noopener\">Skim (fat-free) milk</a></td><td class=\"num\">73</td><td class=\"num\">109</td><td class=\"num\">145</td><td class=\"num\">182</td></tr><tr><td><a href=\"https://fdc.nal.usda.gov/food-details/2705412/nutrients\" target=\"_blank\" rel=\"noopener\">Oat milk</a></td><td class=\"num\">95</td><td class=\"num\">143</td><td class=\"num\">190</td><td class=\"num\">238</td></tr><tr><td><a href=\"https://fdc.nal.usda.gov/food-details/2705405/nutrients\" target=\"_blank\" rel=\"noopener\">Soy milk, unsweetened</a></td><td class=\"num\">81</td><td class=\"num\">121</td><td class=\"num\">162</td><td class=\"num\">202</td></tr><tr><td><a href=\"https://fdc.nal.usda.gov/food-details/2705409/nutrients\" target=\"_blank\" rel=\"noopener\">Almond milk, unsweetened</a></td><td class=\"num\">34</td><td class=\"num\">51</td><td class=\"num\">68</td><td class=\"num\">85</td></tr></tbody></table></div><p class=\"note\">Our estimates from <a href=\"https://fdc.nal.usda.gov/download-datasets\" target=\"_blank\" rel=\"noopener\">USDA FoodData Central</a> (FNDDS 2024-10-31; each milk links to its entry), checked 2026-12-29. Calories per 100 g: whole milk 61, 2% 50, skim 34, oat 45, unsweetened soy 38, unsweetened almond 15. Macro check for the 16 oz 2% latte: 13.8 g protein, 7.9 g fat and 21.3 g carbs give 211 calories at 4-9-4, matching the USDA total.</p><p>USDA's standard <a href=\"https://fdc.nal.usda.gov/food-details/2710386/nutrients\" target=\"_blank\" rel=\"noopener\">latte</a> with 2% milk is 43 calories per 100 g: 155 for its small (360 g, 12 fl oz at 30 g per ounce), 206 for the medium (480 g) and 258 for the large (600 g), close to our table. A <a href=\"https://fdc.nal.usda.gov/food-details/2710387/nutrients\" target=\"_blank\" rel=\"noopener\">nonfat latte</a> is 30 calories per 100 g, or 108 for the small.</p><h2>Cappuccino calories by size and milk</h2><p>USDA's <a href=\"https://fdc.nal.usda.gov/food-details/2710472/nutrients\" target=\"_blank\" rel=\"noopener\">cappuccino</a> recipe uses the same 2 fl oz of espresso but only 6 fl oz of 2% milk, plus 4 fl oz of water, which has no calories. We used that split (1 part espresso, 3 parts milk, 2 parts water) for every size.</p><div class=\"table-wrap\"><table><thead><tr><th>Milk</th><th>8 oz</th><th>12 oz</th><th>16 oz</th><th>20 oz</th></tr></thead><tbody><tr><td><a href=\"https://fdc.nal.usda.gov/food-details/2705385/nutrients\" target=\"_blank\" rel=\"noopener\">Whole milk</a></td><td class=\"num\">78</td><td class=\"num\">117</td><td class=\"num\">156</td><td class=\"num\">195</td></tr><tr><td><a href=\"https://fdc.nal.usda.gov/food-details/2705386/nutrients\" target=\"_blank\" rel=\"noopener\">2% milk</a></td><td class=\"num\">65</td><td class=\"num\">97</td><td class=\"num\">129</td><td class=\"num\">162</td></tr><tr><td><a href=\"https://fdc.nal.usda.gov/food-details/2705388/nutrients\" target=\"_blank\" rel=\"noopener\">Skim (fat-free) milk</a></td><td class=\"num\">45</td><td class=\"num\">68</td><td class=\"num\">90</td><td class=\"num\">113</td></tr><tr><td><a href=\"https://fdc.nal.usda.gov/food-details/2705412/nutrients\" target=\"_blank\" rel=\"noopener\">Oat milk</a></td><td class=\"num\">58</td><td class=\"num\">88</td><td class=\"num\">117</td><td class=\"num\">146</td></tr><tr><td><a href=\"https://fdc.nal.usda.gov/food-details/2705405/nutrients\" target=\"_blank\" rel=\"noopener\">Soy milk, unsweetened</a></td><td class=\"num\">50</td><td class=\"num\">75</td><td class=\"num\">100</td><td class=\"num\">125</td></tr><tr><td><a href=\"https://fdc.nal.usda.gov/food-details/2705409/nutrients\" target=\"_blank\" rel=\"noopener\">Almond milk, unsweetened</a></td><td class=\"num\">22</td><td class=\"num\">33</td><td class=\"num\">44</td><td class=\"num\">55</td></tr></tbody></table></div><p class=\"note\">Our estimates from USDA FoodData Central (FNDDS 2024-10-31), checked 2026-12-29. USDA's standard cappuccino entry with 2% milk (27 calories per 100 g) gives 97, 130 and 162 for its small, medium and large (360, 480, 600 g).</p><h2>Why a latte has more calories than a cappuccino</h2><p>Same espresso, less milk. In USDA's recipes a 12 oz cappuccino has 40% less milk than a 12 oz latte (6 fl oz instead of 10): 27 calories per 100 g against 43. Starbucks shows the same pattern: with 2% milk a grande Caffè Latte is 190 calories and a grande Cappuccino 140. The gap varies: at Costa in the UK a medium latte with semi-skimmed milk is 146 calories and a medium cappuccino 140, only 6 apart. The milk matters more than the drink: a 16 oz latte with skim milk (145) is close to a 16 oz cappuccino with whole milk (156) in our tables.</p><h2>Starbucks, Dunkin' and Costa: the official numbers</h2><p>Plain drinks, no syrup or sugar, from each chain's own nutrition information. We recalculated every row from the chain's own macros (4 calories per gram of protein and carbs, 9 per gram of fat).</p><div class=\"table-wrap\"><table><thead><tr><th>Drink</th><th>Sizes or milks</th><th>Calories (listed)</th><th>Calories from their macros</th></tr></thead><tbody><tr><td>Starbucks Caffè Latte, 2% milk</td><td>Short 8 / Tall 12 / Grande 16 / Venti 20 fl oz</td><td class=\"num\">100 / 150 / 190 / 250</td><td class=\"num\">96 / 154 / 191 / 241</td></tr><tr><td>Starbucks Cappuccino, 2% milk</td><td>Same four sizes</td><td class=\"num\">70 / 100 / 140 / 200</td><td class=\"num\">67 / 104 / 137 / 204</td></tr><tr><td>Dunkin' Hot Latte, whole milk</td><td>Small / Medium / Large</td><td class=\"num\">120 / 170 / 230</td><td class=\"num\">114 / 173 / 232</td></tr><tr><td>Dunkin' Hot Latte, skim milk</td><td>Small / Medium / Large</td><td class=\"num\">70 / 100 / 130</td><td class=\"num\">64 / 96 / 128</td></tr><tr><td>Dunkin' Hot Latte, oatmilk</td><td>Small / Medium / Large</td><td class=\"num\">90 / 130 / 180</td><td class=\"num\">91 / 140 / 185</td></tr><tr><td>Dunkin' Hot Latte, almondmilk</td><td>Small / Medium / Large</td><td class=\"num\">70 / 100 / 130</td><td class=\"num\">66 / 99 / 132</td></tr><tr><td>Dunkin' Cappuccino, whole milk</td><td>Small / Medium / Large</td><td class=\"num\">80 / 120 / 160</td><td class=\"num\">80 / 118 / 156</td></tr><tr><td>Dunkin' Cappuccino, skim milk</td><td>Small / Medium / Large</td><td class=\"num\">45 / 70 / 90</td><td class=\"num\">44 / 64 / 84</td></tr><tr><td>Costa Latte, medium (352 ml)</td><td>Semi-skimmed / whole / skimmed / oat / soya</td><td class=\"num\">146 / 204 / 105 / 184 / 134</td><td class=\"num\">154 / 208 / 110 / 177 / 130</td></tr><tr><td>Costa Cappuccino, medium (332 ml)</td><td>Semi-skimmed / whole / skimmed / oat / soya</td><td class=\"num\">140 / 190 / 105 / 173 / 130</td><td class=\"num\">145 / 192 / 106 / 167 / 127</td></tr></tbody></table></div><p class=\"note\">Sources: Starbucks US nutrition pages for the <a href=\"https://www.starbucks.com/menu/product/407/hot/nutrition\" target=\"_blank\" rel=\"noopener\">Caffè Latte</a> and <a href=\"https://www.starbucks.com/menu/product/409/hot/nutrition\" target=\"_blank\" rel=\"noopener\">Cappuccino</a>; <a href=\"https://assets.ctfassets.net/ubkcphxhphh0/6eWteuQMjRtyQjxnYls5a1/978d4208c77de257455362434eb59b90/DD_W9_nutrition_guide.pdf\" target=\"_blank\" rel=\"noopener\">Dunkin' Nutrition Guide (PDF, updated 11-19-2026)</a>; Costa UK menu pages for the <a href=\"https://www.costa.co.uk/menu/latte\" target=\"_blank\" rel=\"noopener\">Latte</a> and <a href=\"https://www.costa.co.uk/menu/cappuccino\" target=\"_blank\" rel=\"noopener\">Cappuccino</a>, all checked 2026-12-29. Dunkin' does not give cup sizes in ounces in its guide. Every listed total is within 10% of its own macros. Largest gaps in percentage terms: Dunkin' small skim latte and medium skim cappuccino (70 listed, 64 from macros) and medium oat latte (130 listed, 140 from macros).</p><p>A Starbucks tall latte (150) and tall cappuccino (100) are within 10 calories of our 12 oz 2% figures (158 and 97). Café plant milks may be sweetened: Dunkin' lists 10 to 19 g of added sugar in its almondmilk latte, while the unsweetened almond milk in our table has no sugar.</p><h2>How much sugar adds</h2><p>USDA's <a href=\"https://fdc.nal.usda.gov/food-details/2710389/nutrients\" target=\"_blank\" rel=\"noopener\">flavored latte</a> is the same recipe with 1 tablespoon of sugar per 12 oz, and that lifts it from 43 to 55 calories per 100 g, about 205 calories for the small instead of 155. One teaspoon of <a href=\"https://fdc.nal.usda.gov/food-details/169655/nutrients\" target=\"_blank\" rel=\"noopener\">granulated sugar</a> (4.2 g) is about 16 calories. In Dunkin's guide a large hot latte with skim milk goes from 130 calories to 270 with sugar (35 g of added sugar).</p><h2>How to log your latte or cappuccino</h2><p>Pick your size and milk, then add any sugar or syrup. At a chain, its own number is the better choice; our guide to <a href=\"/guides/restaurant-calories/\">counting calories at a restaurant</a> explains how to find it. If a daily coffee is eating into your target, <a href=\"/guides/what-to-order-when-counting-calories/\">what to order when you're counting calories</a> helps you fit it in, and <a href=\"/guides/log-meals-by-voice-or-text/\">logging by voice or text</a> takes one short sentence.</p>",
+  "app_box": "Type or say “grande oat latte” and YumYummy looks for official data first (restaurant menus, USDA FoodData Central, labels), marks the entry Exact or Estimate and links the source, and you can adjust the size. Logging takes about 10 seconds.",
+  "faq": [
+    {
+      "q": "How many calories are in a Starbucks grande latte?",
+      "a": "Starbucks lists a grande (16 fl oz) Caffè Latte with 2% milk at 190 calories, with 13 g protein, 7 g fat and 19 g carbs. A grande Cappuccino is 140."
+    },
+    {
+      "q": "Does a cappuccino have fewer calories than a latte?",
+      "a": "Usually yes, in the same size, because it has less milk: USDA's recipe uses 6 fl oz of milk in a 12 oz cappuccino and 10 fl oz in a latte. At Starbucks a grande is 140 against 190; at Costa a medium is 140 against 146."
+    },
+    {
+      "q": "How many calories are in a latte with oat milk?",
+      "a": "About 143 for 12 oz and 190 for 16 oz by our estimate from USDA oat milk data. Dunkin' lists its hot oatmilk latte at 90, 130 and 180 calories (small, medium, large), and Costa its medium oat latte at 184."
+    },
+    {
+      "q": "How many calories are in a skim latte?",
+      "a": "About 109 for 12 oz and 145 for 16 oz by our USDA estimate. Dunkin' lists its hot latte with skim milk at 70, 100 and 130 calories for small, medium and large."
+    },
+    {
+      "q": "How many calories are in a shot of espresso?",
+      "a": "Almost none: USDA puts espresso at 9 calories per 100 g, about 3 per fluid ounce (30 g). Dunkin' lists a single shot at 5 calories."
+    }
+  ],
+  "sources": [
+    {
+      "name": "USDA FoodData Central: download datasets (FNDDS 2024-10-31, SR Legacy 2018-04)",
+      "url": "https://fdc.nal.usda.gov/download-datasets",
+      "checked": "2026-12-29"
+    },
+    {
+      "name": "USDA FoodData Central: Coffee, Latte (FNDDS) (FDC 2710386)",
+      "url": "https://fdc.nal.usda.gov/food-details/2710386/nutrients",
+      "checked": "2026-12-29"
+    },
+    {
+      "name": "USDA FoodData Central: Coffee, Latte, nonfat (FNDDS) (FDC 2710387)",
+      "url": "https://fdc.nal.usda.gov/food-details/2710387/nutrients",
+      "checked": "2026-12-29"
+    },
+    {
+      "name": "USDA FoodData Central: Coffee, Latte, flavored (FNDDS) (FDC 2710389)",
+      "url": "https://fdc.nal.usda.gov/food-details/2710389/nutrients",
+      "checked": "2026-12-29"
+    },
+    {
+      "name": "USDA FoodData Central: Coffee, Cappuccino (FNDDS) (FDC 2710472)",
+      "url": "https://fdc.nal.usda.gov/food-details/2710472/nutrients",
+      "checked": "2026-12-29"
+    },
+    {
+      "name": "USDA FoodData Central: Coffee, espresso (FNDDS) (FDC 2710378)",
+      "url": "https://fdc.nal.usda.gov/food-details/2710378/nutrients",
+      "checked": "2026-12-29"
+    },
+    {
+      "name": "USDA FoodData Central: Milk, whole (FNDDS) (FDC 2705385)",
+      "url": "https://fdc.nal.usda.gov/food-details/2705385/nutrients",
+      "checked": "2026-12-29"
+    },
+    {
+      "name": "USDA FoodData Central: Milk, reduced fat (2%) (FNDDS) (FDC 2705386)",
+      "url": "https://fdc.nal.usda.gov/food-details/2705386/nutrients",
+      "checked": "2026-12-29"
+    },
+    {
+      "name": "USDA FoodData Central: Milk, fat free (skim) (FNDDS) (FDC 2705388)",
+      "url": "https://fdc.nal.usda.gov/food-details/2705388/nutrients",
+      "checked": "2026-12-29"
+    },
+    {
+      "name": "USDA FoodData Central: Oat milk (FNDDS) (FDC 2705412)",
+      "url": "https://fdc.nal.usda.gov/food-details/2705412/nutrients",
+      "checked": "2026-12-29"
+    },
+    {
+      "name": "USDA FoodData Central: Soy milk, unsweetened (FNDDS) (FDC 2705405)",
+      "url": "https://fdc.nal.usda.gov/food-details/2705405/nutrients",
+      "checked": "2026-12-29"
+    },
+    {
+      "name": "USDA FoodData Central: Almond milk, unsweetened (FNDDS) (FDC 2705409)",
+      "url": "https://fdc.nal.usda.gov/food-details/2705409/nutrients",
+      "checked": "2026-12-29"
+    },
+    {
+      "name": "USDA FoodData Central: Sugars, granulated (SR Legacy) (FDC 169655)",
+      "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+      "checked": "2026-12-29"
+    },
+    {
+      "name": "Starbucks US: Caffè Latte nutrition",
+      "url": "https://www.starbucks.com/menu/product/407/hot/nutrition",
+      "checked": "2026-12-29"
+    },
+    {
+      "name": "Starbucks US: Cappuccino nutrition",
+      "url": "https://www.starbucks.com/menu/product/409/hot/nutrition",
+      "checked": "2026-12-29"
+    },
+    {
+      "name": "Dunkin': Nutrition Guide (PDF, updated 11-19-2026)",
+      "url": "https://assets.ctfassets.net/ubkcphxhphh0/6eWteuQMjRtyQjxnYls5a1/978d4208c77de257455362434eb59b90/DD_W9_nutrition_guide.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "name": "Costa Coffee UK: Latte",
+      "url": "https://www.costa.co.uk/menu/latte",
+      "checked": "2026-12-29"
+    },
+    {
+      "name": "Costa Coffee UK: Cappuccino",
+      "url": "https://www.costa.co.uk/menu/cappuccino",
+      "checked": "2026-12-29"
+    }
+  ],
+  "related": [
+    {
+      "slug": "restaurant-calories",
+      "title": "How to count calories at a restaurant, including local chains"
+    },
+    {
+      "slug": "what-to-order-when-counting-calories",
+      "title": "What to order when you're counting calories"
+    },
+    {
+      "slug": "log-meals-by-voice-or-text",
+      "title": "How to log meals by voice or text in seconds"
+    },
+    {
+      "slug": "packaged-food-calories",
+      "title": "How to find the calories of a packaged or branded product"
+    }
+  ]
+}
