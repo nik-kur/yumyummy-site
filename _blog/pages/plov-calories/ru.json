@@ -1,0 +1,132 @@
+{
+  "title": "Калорийность плова: сколько ккал в 100 г и в тарелке",
+  "description": "Калорийность плова с бараниной — около 170 ккал на 100 г, тарелка 300 г — около 510 ккал. С говядиной и курицей без кожи — 140–145 ккал на 100 г. Оценка по данным USDA.",
+  "h1": "Калорийность плова",
+  "date_published": "2026-12-29",
+  "date_modified": "2026-12-29",
+  "answer": "<p>Калорийность плова с бараниной, по нашей оценке, — около 170 ккал на 100 г готового блюда, тарелка 300 г — около 510 ккал. С говядиной выходит около 145 ккал на 100 г (430 ккал на тарелку), с куриным бедром без кожи — около 140 ккал (420 ккал).</p>\n<p>Это расчёт по ингредиентам на основе данных USDA FoodData Central, проверено 22.12.2026. Сильнее всего итог меняют количество масла и жирность мяса, поэтому ниже есть раскладка, все допущения и таблица для пересчёта под свой казан.</p>",
+  "body": "<h2>Сколько калорий в плове: итог по видам мяса</h2>\n<p>Это оценка, а не лабораторный анализ: мы сложили калорийность сырых продуктов по данным USDA и разделили на расчётный вес готового плова. Раскладка на один казан: 500 г риса, 500 г мяса, 500 г моркови, 200 г лука и 100 г растительного масла. Тарелка 300 г взята как пример порции.</p>\n<div class=\"table-wrap\"><table>\n<thead><tr><th>Плов</th><th>Ккал на 100 г</th><th>Белки, г</th><th>Жиры, г</th><th>Углеводы, г</th><th>Тарелка 300 г, ккал</th></tr></thead>\n<tbody>\n<tr><td>С бараниной</td><td class=\"num\">171</td><td class=\"num\">5,0</td><td class=\"num\">8,4</td><td class=\"num\">18,5</td><td class=\"num\">513</td></tr>\n<tr><td>С говядиной</td><td class=\"num\">143</td><td class=\"num\">6,0</td><td class=\"num\">5,0</td><td class=\"num\">18,4</td><td class=\"num\">429</td></tr>\n<tr><td>С куриным бедром без кожи</td><td class=\"num\">139</td><td class=\"num\">5,4</td><td class=\"num\">4,8</td><td class=\"num\">18,0</td><td class=\"num\">417</td></tr>\n<tr><td>С куриным бедром с кожей</td><td class=\"num\">158</td><td class=\"num\">4,8</td><td class=\"num\">7,2</td><td class=\"num\">18,0</td><td class=\"num\">474</td></tr>\n</tbody></table></div>\n<p class=\"note\">Оценка YumYummy по данным <a href=\"https://fdc.nal.usda.gov/\" target=\"_blank\" rel=\"noopener\">USDA FoodData Central</a> (ссылки на каждый продукт — в таблице ниже), проверено 22.12.2026. Калории взяты из энергетической ценности USDA. Пересчёт по формуле 4·Б + 9·Ж + 4·У даёт до 2% меньше.</p>\n<h2>Раскладка: из чего мы считали</h2>\n<p>Все веса сырые, до готовки. Рис — белый длиннозёрный, баранина — лопатка вместе с жиром, говядина — нарезка для тушения из лопаточной части, курица — бедро без кожи. В каждый вариант идёт только один вид мяса. Подсолнечное и <a href=\"https://fdc.nal.usda.gov/food-details/171024/nutrients\" target=\"_blank\" rel=\"noopener\">хлопковое</a> масло в USDA одинаковы по калорийности: 884 ккал на 100 г.</p>\n<div class=\"table-wrap\"><table>\n<thead><tr><th>Продукт</th><th>Сырой вес, г</th><th>Ккал на 100 г</th><th>Ккал в казане</th><th>Белки, г</th><th>Жиры, г</th><th>Углеводы, г</th></tr></thead>\n<tbody>\n<tr><td><a href=\"https://fdc.nal.usda.gov/food-details/169756/nutrients\" target=\"_blank\" rel=\"noopener\">Рис белый длиннозёрный, сухой</a></td><td class=\"num\">500</td><td class=\"num\">365</td><td class=\"num\">1825</td><td class=\"num\">35,6</td><td class=\"num\">3,3</td><td class=\"num\">399,8</td></tr>\n<tr><td><a href=\"https://fdc.nal.usda.gov/food-details/172496/nutrients\" target=\"_blank\" rel=\"noopener\">Баранина, лопатка с жиром</a></td><td class=\"num\">500</td><td class=\"num\">264</td><td class=\"num\">1320</td><td class=\"num\">82,9</td><td class=\"num\">107,3</td><td class=\"num\">0</td></tr>\n<tr><td><a href=\"https://fdc.nal.usda.gov/food-details/171206/nutrients\" target=\"_blank\" rel=\"noopener\">Говядина для тушения</a></td><td class=\"num\">500</td><td class=\"num\">128</td><td class=\"num\">640</td><td class=\"num\">108,8</td><td class=\"num\">22,4</td><td class=\"num\">0,8</td></tr>\n<tr><td><a href=\"https://fdc.nal.usda.gov/food-details/173627/nutrients\" target=\"_blank\" rel=\"noopener\">Куриное бедро без кожи</a></td><td class=\"num\">500</td><td class=\"num\">121</td><td class=\"num\">605</td><td class=\"num\">98,3</td><td class=\"num\">20,6</td><td class=\"num\">0</td></tr>\n<tr><td><a href=\"https://fdc.nal.usda.gov/food-details/170393/nutrients\" target=\"_blank\" rel=\"noopener\">Морковь</a></td><td class=\"num\">500</td><td class=\"num\">41</td><td class=\"num\">205</td><td class=\"num\">4,7</td><td class=\"num\">1,2</td><td class=\"num\">47,9</td></tr>\n<tr><td><a href=\"https://fdc.nal.usda.gov/food-details/170000/nutrients\" target=\"_blank\" rel=\"noopener\">Лук репчатый</a></td><td class=\"num\">200</td><td class=\"num\">40</td><td class=\"num\">80</td><td class=\"num\">2,2</td><td class=\"num\">0,2</td><td class=\"num\">18,7</td></tr>\n<tr><td><a href=\"https://fdc.nal.usda.gov/food-details/171017/nutrients\" target=\"_blank\" rel=\"noopener\">Масло подсолнечное</a></td><td class=\"num\">100</td><td class=\"num\">884</td><td class=\"num\">884</td><td class=\"num\">0</td><td class=\"num\">100</td><td class=\"num\">0</td></tr>\n</tbody></table></div>\n<p class=\"note\">Источник: <a href=\"https://fdc.nal.usda.gov/\" target=\"_blank\" rel=\"noopener\">USDA FoodData Central</a>, раздел SR Legacy, проверено 22.12.2026. Белки, жиры и углеводы пересчитаны на вес из таблицы и округлены до 0,1 г.</p>\n<p>Итого на казан с бараниной — 4314 ккал (белки 125,4 г, жиры 211,9 г, углеводы 466,3 г), с говядиной — 3634 ккал, с курицей без кожи — 3599 ккал. По формуле 4·Б + 9·Ж + 4·У казан с бараниной даёт 4274 ккал, на 0,9% меньше, то есть цифры сходятся.</p>\n<h2>Сырой или готовый вес: сколько весит плов из казана</h2>\n<p>Калории мы считаем по сырым продуктам, а на 100 г делим по весу готового блюда. Путать эти веса нельзя: в 100 г <a href=\"https://fdc.nal.usda.gov/food-details/169756/nutrients\" target=\"_blank\" rel=\"noopener\">сухого риса</a> 365 ккал, а в 100 г <a href=\"https://fdc.nal.usda.gov/food-details/169757/nutrients\" target=\"_blank\" rel=\"noopener\">варёного</a> — 130 ккал. Разница в 2,8 раза — это вода: в варёном рисе её 68,4 г на 100 г, в сухом — 11,6 г.</p>\n<p>Вес готового плова мы оценили так:</p>\n<ul>\n<li>Рис впитывает воду. Мы считаем, что сухое вещество не меняется, поэтому из 500 г сухого риса получается около 1400 г готового (коэффициент 2,8 по содержанию воды в сухом и варёном рисе USDA).</li>\n<li>Мясо при тушении теряет воду. Мы сравнили белок в сыром и тушёном мясе по USDA: <a href=\"https://fdc.nal.usda.gov/food-details/172497/nutrients\" target=\"_blank\" rel=\"noopener\">баранья лопатка</a> теряет около 35% сырого веса в виде воды, <a href=\"https://fdc.nal.usda.gov/food-details/171203/nutrients\" target=\"_blank\" rel=\"noopener\">говядина</a> — около 32%, <a href=\"https://fdc.nal.usda.gov/food-details/172853/nutrients\" target=\"_blank\" rel=\"noopener\">куриное бедро без кожи</a> — около 23%. Вытопленный жир мы считаем оставшимся в казане и его калории не вычитаем.</li>\n<li>Морковь, лук и масло считаем без потери веса. Это допущение: если овощи при обжарке потеряют часть воды, плов станет немного калорийнее на 100 г.</li>\n</ul>\n<p>Получается около 2520 г готового плова с бараниной, 2540 г с говядиной и 2590 г с курицей. Если ваш плов суше, на 100 г калорий будет больше: при весе на 10% меньше — примерно на 11% больше. От веса готового блюда не зависит доля казана: если разделить казан с бараниной на 6 равных порций, в каждой будет около 720 ккал, с говядиной — около 606, с курицей — около 600.</p>\n<h2>Сколько калорий добавляет масло</h2>\n<p>Масло — самый калорийный продукт в плове: 884 ккал на 100 г. По USDA <a href=\"https://fdc.nal.usda.gov/food-details/171017/nutrients\" target=\"_blank\" rel=\"noopener\">столовая ложка масла</a> весит 13,6 г и даёт около 120 ккал. В нашей раскладке 100 г масла (примерно 7 столовых ложек) — это 884 ккал, около пятой части всех калорий казана с бараниной.</p>\n<div class=\"table-wrap\"><table>\n<thead><tr><th>Масло на казан</th><th>С бараниной, ккал на 100 г</th><th>С бараниной, тарелка 300 г</th><th>С говядиной, ккал на 100 г</th><th>С курицей, ккал на 100 г</th></tr></thead>\n<tbody>\n<tr><td>50 г</td><td class=\"num\">157</td><td class=\"num\">470</td><td class=\"num\">128</td><td class=\"num\">124</td></tr>\n<tr><td>100 г</td><td class=\"num\">171</td><td class=\"num\">513</td><td class=\"num\">143</td><td class=\"num\">139</td></tr>\n<tr><td>150 г</td><td class=\"num\">185</td><td class=\"num\">554</td><td class=\"num\">157</td><td class=\"num\">153</td></tr>\n</tbody></table></div>\n<p class=\"note\">Расчёт YumYummy по данным <a href=\"https://fdc.nal.usda.gov/\" target=\"_blank\" rel=\"noopener\">USDA FoodData Central</a>, проверено 22.12.2026. Рис, мясо и овощи те же, что в раскладке выше; курица — бедро без кожи.</p>\n<p>Каждые 50 г масла добавляют в казан 442 ккал, а в 100 г готового плова — около 14–15 ккал. Это больше, чем разница между говядиной и курицей без кожи.</p>\n<h2>Баранина, говядина или курица: что меняет мясо</h2>\n<p>Сырая баранья лопатка с жиром по USDA содержит 264 ккал и 21,5 г жира на 100 г, говядина для тушения — 128 ккал и 4,5 г жира, куриное бедро без кожи — 121 ккал и 4,1 г жира. Поэтому замена баранины на такую говядину убирает из казана 680 ккал, а из тарелки 300 г — около 85 ккал.</p>\n<p>Жирность куска влияет не меньше, чем вид мяса. <a href=\"https://fdc.nal.usda.gov/food-details/169491/nutrients\" target=\"_blank\" rel=\"noopener\">Говяжья лопатка с жиром</a> по USDA — 244 ккал на 100 г, почти как баранина, и плов с ней выходит около 165 ккал на 100 г. <a href=\"https://fdc.nal.usda.gov/food-details/172385/nutrients\" target=\"_blank\" rel=\"noopener\">Куриное бедро с кожей</a> — 221 ккал на 100 г, и плов с ним (около 158 ккал на 100 г) ближе к бараньему, чем к плову с бедром без кожи. Если хотите плов полегче, срежьте видимый жир, снимите с курицы кожу и уменьшите масло.</p>\n<h2>Как записать плов, если вы считаете калории</h2>\n<p>Дома плов можно посчитать точнее: взвесьте сырые продукты, сложите их калорийность, взвесьте готовое блюдо и разделите. Если казан взвесить нечем, делите итог на число одинаковых порций. Для оценки на глаз подойдёт таблица выше: найдите своё мясо и количество масла на 500 г риса.</p>\n<p>В кафе вы обычно не знаете, сколько масла и какое мясо положили. Чтобы не занизить итог, берите самый калорийный вариант нашего расчёта: плов с бараниной и 150 г масла на казан, около 185 ккал на 100 г. Как оценивать блюда, по которым заведение ничего не публикует, разобрано в статье о том, <a href=\"/ru/guides/restaurant-calories/\">как считать калории в ресторане</a>. Если хотите записать плов по снимку, сначала прочитайте, <a href=\"/ru/guides/count-calories-from-a-photo/\">можно ли посчитать калории по фото еды</a>, а общие приёмы для обеда вне дома собраны в статье о том, <a href=\"/ru/guides/what-to-order-when-counting-calories/\">что заказать, если считаешь калории</a>.</p>\n",
+  "app_box": "Напишите «тарелка плова с бараниной» — если готовых официальных данных нет, YumYummy разберёт блюдо на ингредиенты, покажет допущения и ссылку на источник у каждой части. Порцию можно поправить, а сама запись занимает около 10 секунд.",
+  "faq": [
+    {
+      "q": "Сколько калорий в 100 г плова?",
+      "a": "По нашему расчёту на основе данных USDA, в 100 г плова с бараниной около 171 ккал, с говядиной — 143 ккал, с куриным бедром без кожи — 139 ккал. Расчёт сделан для 100 г масла на 500 г сухого риса."
+    },
+    {
+      "q": "Сколько калорий в тарелке плова?",
+      "a": "Тарелка 300 г — около 510 ккал с бараниной, 430 ккал с говядиной и 420 ккал с курицей без кожи. Тарелка 400 г — около 680, 570 и 560 ккал соответственно."
+    },
+    {
+      "q": "Сколько калорий в плове с курицей?",
+      "a": "С куриным бедром без кожи — около 139 ккал на 100 г, с кожей — около 158 ккал. Если взять 50 г масла вместо 100 г на казан, плов с бедром без кожи выйдет около 124 ккал на 100 г."
+    },
+    {
+      "q": "Какой плов наименее калорийный?",
+      "a": "В нашем расчёте самый лёгкий вариант — с куриным бедром без кожи и 50 г масла на 500 г риса: около 124 ккал на 100 г. Говядина для тушения с тем же маслом даёт около 128 ккал."
+    },
+    {
+      "q": "Для плова считать калорийность сухого или варёного риса?",
+      "a": "Если вы складываете продукты для всего казана, берите сухой рис: 365 ккал на 100 г по USDA. Варёный рис (130 ккал на 100 г) нужен, только если вы считаете уже готовую порцию риса отдельно."
+    }
+  ],
+  "sources": [
+    {
+      "name": "USDA FoodData Central: рис белый длиннозёрный, сухой (FDC 169756)",
+      "url": "https://fdc.nal.usda.gov/food-details/169756/nutrients",
+      "checked": "2026-12-22"
+    },
+    {
+      "name": "USDA FoodData Central: рис белый длиннозёрный, варёный (FDC 169757)",
+      "url": "https://fdc.nal.usda.gov/food-details/169757/nutrients",
+      "checked": "2026-12-22"
+    },
+    {
+      "name": "USDA FoodData Central: баранья лопатка с жиром, сырая (FDC 172496)",
+      "url": "https://fdc.nal.usda.gov/food-details/172496/nutrients",
+      "checked": "2026-12-22"
+    },
+    {
+      "name": "USDA FoodData Central: баранья лопатка с жиром, тушёная (FDC 172497)",
+      "url": "https://fdc.nal.usda.gov/food-details/172497/nutrients",
+      "checked": "2026-12-22"
+    },
+    {
+      "name": "USDA FoodData Central: говядина для тушения, сырая (FDC 171206)",
+      "url": "https://fdc.nal.usda.gov/food-details/171206/nutrients",
+      "checked": "2026-12-22"
+    },
+    {
+      "name": "USDA FoodData Central: говядина для тушения, тушёная (FDC 171203)",
+      "url": "https://fdc.nal.usda.gov/food-details/171203/nutrients",
+      "checked": "2026-12-22"
+    },
+    {
+      "name": "USDA FoodData Central: говяжья лопатка с жиром, сырая (FDC 169491)",
+      "url": "https://fdc.nal.usda.gov/food-details/169491/nutrients",
+      "checked": "2026-12-22"
+    },
+    {
+      "name": "USDA FoodData Central: говяжья лопатка с жиром, тушёная (FDC 168667)",
+      "url": "https://fdc.nal.usda.gov/food-details/168667/nutrients",
+      "checked": "2026-12-22"
+    },
+    {
+      "name": "USDA FoodData Central: куриное бедро без кожи, сырое (FDC 173627)",
+      "url": "https://fdc.nal.usda.gov/food-details/173627/nutrients",
+      "checked": "2026-12-22"
+    },
+    {
+      "name": "USDA FoodData Central: куриное бедро без кожи, тушёное (FDC 172853)",
+      "url": "https://fdc.nal.usda.gov/food-details/172853/nutrients",
+      "checked": "2026-12-22"
+    },
+    {
+      "name": "USDA FoodData Central: куриное бедро с кожей, сырое (FDC 172385)",
+      "url": "https://fdc.nal.usda.gov/food-details/172385/nutrients",
+      "checked": "2026-12-22"
+    },
+    {
+      "name": "USDA FoodData Central: куриное бедро с кожей, тушёное (FDC 173626)",
+      "url": "https://fdc.nal.usda.gov/food-details/173626/nutrients",
+      "checked": "2026-12-22"
+    },
+    {
+      "name": "USDA FoodData Central: морковь, сырая (FDC 170393)",
+      "url": "https://fdc.nal.usda.gov/food-details/170393/nutrients",
+      "checked": "2026-12-22"
+    },
+    {
+      "name": "USDA FoodData Central: лук репчатый, сырой (FDC 170000)",
+      "url": "https://fdc.nal.usda.gov/food-details/170000/nutrients",
+      "checked": "2026-12-22"
+    },
+    {
+      "name": "USDA FoodData Central: масло подсолнечное (FDC 171017)",
+      "url": "https://fdc.nal.usda.gov/food-details/171017/nutrients",
+      "checked": "2026-12-22"
+    },
+    {
+      "name": "USDA FoodData Central: масло хлопковое (FDC 171024)",
+      "url": "https://fdc.nal.usda.gov/food-details/171024/nutrients",
+      "checked": "2026-12-22"
+    }
+  ],
+  "related": [
+    {
+      "slug": "restaurant-calories",
+      "title": "Как считать калории в ресторане, включая местные сети"
+    },
+    {
+      "slug": "count-calories-from-a-photo",
+      "title": "Можно ли посчитать калории по фото еды?"
+    },
+    {
+      "slug": "what-to-order-when-counting-calories",
+      "title": "Что заказать, если считаешь калории"
+    },
+    {
+      "slug": "kfc-kazakhstan-calories",
+      "title": "Калорийность KFC в Казахстане"
+    }
+  ]
+}
